@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Recruitment</string>
+    <string name="firstName">Введите имя</string>
+    <string name="lastName">Введите фамилию</string>
+    <string name="age">Возраст</string>
+    <string name="role">Должность</string>
+    <string name="dataCard">Карточка работника</string>
+    <string name="add">Сохранить</string>
+    <string name="exit">Выход</string>
+
+    <string-array name = "roles">
+        <item> Должность </item>
+        <item> Инженер </item>
+        <item> Ведущий инженер </item>
+        <item> Специалист </item>
+        <item> Ведущий специалист </item>
+        <item> Экономист </item>
+        <item> Ведущий экономист </item>
+        <item> Менеджер </item>
+    </string-array>
+
+    <string-array name = "sort">
+        <item> Отсортировать </item>
+        <item> Инженер </item>
+        <item> Ведущий инженер </item>
+        <item> Специалист </item>
+        <item> Ведущий специалист </item>
+        <item> Экономист </item>
+        <item> Ведущий экономист </item>
+        <item> Менеджер </item>
+        <item> Сбросить фильтр </item>
+    </string-array>
+
+</resources>
